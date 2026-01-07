@@ -1,0 +1,76 @@
+{
+  "hotel_name": "LotusScape ahangama",
+  "city": "Ahangama",
+  "photos": [
+    {
+      "filename": "photo-01.jpg",
+      "path": "/images/hotel/photo-01.jpg",
+      "index": 0,
+      "size_kb": 276
+    },
+    {
+      "filename": "photo-02.jpg",
+      "path": "/images/hotel/photo-02.jpg",
+      "index": 1,
+      "size_kb": 162
+    },
+    {
+      "filename": "photo-03.jpg",
+      "path": "/images/hotel/photo-03.jpg",
+      "index": 2,
+      "size_kb": 68
+    },
+    {
+      "filename": "photo-04.jpg",
+      "path": "/images/hotel/photo-04.jpg",
+      "index": 3,
+      "size_kb": 150
+    },
+    {
+      "filename": "photo-05.jpg",
+      "path": "/images/hotel/photo-05.jpg",
+      "index": 4,
+      "size_kb": 197
+    },
+    {
+      "filename": "photo-06.jpg",
+      "path": "/images/hotel/photo-06.jpg",
+      "index": 5,
+      "size_kb": 130
+    },
+    {
+      "filename": "photo-07.jpg",
+      "path": "/images/hotel/photo-07.jpg",
+      "index": 6,
+      "size_kb": 115
+    },
+    {
+      "filename": "photo-08.jpg",
+      "path": "/images/hotel/photo-08.jpg",
+      "index": 7,
+      "size_kb": 120
+    },
+    {
+      "filename": "photo-09.jpg",
+      "path": "/images/hotel/photo-09.jpg",
+      "index": 8,
+      "size_kb": 182
+    },
+    {
+      "filename": "photo-10.jpg",
+      "path": "/images/hotel/photo-10.jpg",
+      "index": 9,
+      "size_kb": 1058
+    }
+  ],
+  "place_info": {
+    "name": "LotusScape ahangama",
+    "address": "Bogahagodallewatthe,munidasa mawatha,Ahangama, Ahanga, Sri Lanka",
+    "rating": 5,
+    "reviews_count": 11,
+    "phone": "076 208 7731",
+    "website": null,
+    "place_id": "ChIJJdkMSgAV4ToRhrU018sMLkI"
+  },
+  "error": null
+}

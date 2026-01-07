@@ -1,0 +1,212 @@
+{
+  "hotelName": "LotusScape ahangama",
+  "slug": "lotusscape-ahangama",
+  "template": "tropical",
+  "data": {
+    "name": "LotusScape ahangama",
+    "zone": "Ahangama",
+    "phone": "076 208 7731",
+    "booking_url": "https://www.booking.com/searchresults.html?ss=LotusScape+ahangama+Sri+Lanka",
+    "booking_search": "https://www.booking.com/searchresults.html?ss=LotusScape+ahangama+Sri+Lanka",
+    "instagram": "",
+    "google_maps_url": "https://maps.google.com/?cid=4768763125060384134&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "rating": 5,
+    "reviews_count": 11,
+    "address": "Bogahagodallewatthe,munidasa mawatha,Ahangama, Ahanga, Sri Lanka"
+  },
+  "options": {
+    "static": true,
+    "skipPhotos": false,
+    "deploy": false
+  },
+  "content": {
+    "siteSettings": {
+      "name": "LotusScape ahangama",
+      "tagline": "Your escape in Ahangama, Sri Lanka",
+      "contact": {
+        "phone": "076 208 7731",
+        "whatsapp": "0762087731",
+        "email": "info@lotusscape-ahangama.com",
+        "address": "Bogahagodallewatthe,munidasa mawatha,Ahangama, Ahanga, Sri Lanka"
+      },
+      "booking": {
+        "url": "https://www.booking.com/searchresults.html?ss=LotusScape+ahangama+Ahangama+Sri+Lanka",
+        "buttonText": "Book Now"
+      },
+      "social": {
+        "instagram": "",
+        "googleMaps": "https://maps.google.com/?cid=4768763125060384134&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      },
+      "seo": {
+        "title": "LotusScape ahangama | Beachfront Hotel in Ahangama, Sri Lanka",
+        "description": "Experience paradise at LotusScape ahangama. Steps from the beach Ahangama, Sri Lanka. Perfect for surfers and beach lovers."
+      },
+      "mainImage": "/images/hotel/photo-01.jpg"
+    },
+    "homepage": {
+      "hero": {
+        "title": "Welcome to LotusScape ahangama",
+        "subtitle": "Your beachfront escape in Ahangama",
+        "ctaText": "Book Your Stay",
+        "ctaUrl": "https://www.booking.com/searchresults.html?ss=LotusScape+ahangama+Ahangama+Sri+Lanka",
+        "backgroundImage": "/images/hotel/photo-01.jpg"
+      },
+      "about": {
+        "title": "About Us",
+        "description": "Nestled along the beautiful coast of Ahangama, LotusScape ahangama offers an unforgettable experience in Sri Lanka's southern coast. Whether you're here for world-class surf breaks or simply to unwind by the ocean, we provide the perfect blend of comfort and authentic Sri Lankan hospitality.",
+        "image": "/images/hotel/photo-02.jpg"
+      },
+      "features": [
+        {
+          "title": "Beachfront Location",
+          "description": "Steps away from pristine sandy beaches",
+          "icon": "location"
+        },
+        {
+          "title": "Local Experience",
+          "description": "Immerse yourself in authentic Sri Lankan culture and cuisine",
+          "icon": "culture"
+        },
+        {
+          "title": "Surf Paradise",
+          "description": "Access to world-renowned surf breaks",
+          "icon": "surf"
+        }
+      ],
+      "gallery": {
+        "title": "Gallery",
+        "subtitle": "Discover our paradise",
+        "images": [
+          {
+            "src": "/images/hotel/photo-01.jpg",
+            "alt": "LotusScape ahangama - Photo 1",
+            "caption": "LotusScape ahangama"
+          },
+          {
+            "src": "/images/hotel/photo-02.jpg",
+            "alt": "LotusScape ahangama - Photo 2",
+            "caption": "LotusScape ahangama - Vue 2"
+          },
+          {
+            "src": "/images/hotel/photo-03.jpg",
+            "alt": "LotusScape ahangama - Photo 3",
+            "caption": "LotusScape ahangama - Vue 3"
+          },
+          {
+            "src": "/images/hotel/photo-04.jpg",
+            "alt": "LotusScape ahangama - Photo 4",
+            "caption": "LotusScape ahangama - Vue 4"
+          },
+          {
+            "src": "/images/hotel/photo-05.jpg",
+            "alt": "LotusScape ahangama - Photo 5",
+            "caption": "LotusScape ahangama - Vue 5"
+          },
+          {
+            "src": "/images/hotel/photo-06.jpg",
+            "alt": "LotusScape ahangama - Photo 6",
+            "caption": "LotusScape ahangama - Vue 6"
+          },
+          {
+            "src": "/images/hotel/photo-07.jpg",
+            "alt": "LotusScape ahangama - Photo 7",
+            "caption": "LotusScape ahangama - Vue 7"
+          },
+          {
+            "src": "/images/hotel/photo-08.jpg",
+            "alt": "LotusScape ahangama - Photo 8",
+            "caption": "LotusScape ahangama - Vue 8"
+          },
+          {
+            "src": "/images/hotel/photo-09.jpg",
+            "alt": "LotusScape ahangama - Photo 9",
+            "caption": "LotusScape ahangama - Vue 9"
+          },
+          {
+            "src": "/images/hotel/photo-10.jpg",
+            "alt": "LotusScape ahangama - Photo 10",
+            "caption": "LotusScape ahangama - Vue 10"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready for Paradise?",
+        "description": "Book your stay at LotusScape ahangama and discover the magic of Ahangama.",
+        "buttonText": "Check Availability",
+        "buttonUrl": "https://www.booking.com/searchresults.html?ss=LotusScape+ahangama+Ahangama+Sri+Lanka",
+        "backgroundImage": "/images/hotel/photo-10.jpg"
+      }
+    },
+    "footer": {
+      "copyright": "2026 LotusScape ahangama. All rights reserved.",
+      "address": "Bogahagodallewatthe,munidasa mawatha,Ahangama, Ahanga, Sri Lanka",
+      "phone": "076 208 7731"
+    },
+    "gallery": [
+      {
+        "src": "/images/hotel/photo-01.jpg",
+        "alt": "LotusScape ahangama - Photo 1",
+        "caption": "LotusScape ahangama"
+      },
+      {
+        "src": "/images/hotel/photo-02.jpg",
+        "alt": "LotusScape ahangama - Photo 2",
+        "caption": "LotusScape ahangama - Vue 2"
+      },
+      {
+        "src": "/images/hotel/photo-03.jpg",
+        "alt": "LotusScape ahangama - Photo 3",
+        "caption": "LotusScape ahangama - Vue 3"
+      },
+      {
+        "src": "/images/hotel/photo-04.jpg",
+        "alt": "LotusScape ahangama - Photo 4",
+        "caption": "LotusScape ahangama - Vue 4"
+      },
+      {
+        "src": "/images/hotel/photo-05.jpg",
+        "alt": "LotusScape ahangama - Photo 5",
+        "caption": "LotusScape ahangama - Vue 5"
+      },
+      {
+        "src": "/images/hotel/photo-06.jpg",
+        "alt": "LotusScape ahangama - Photo 6",
+        "caption": "LotusScape ahangama - Vue 6"
+      },
+      {
+        "src": "/images/hotel/photo-07.jpg",
+        "alt": "LotusScape ahangama - Photo 7",
+        "caption": "LotusScape ahangama - Vue 7"
+      },
+      {
+        "src": "/images/hotel/photo-08.jpg",
+        "alt": "LotusScape ahangama - Photo 8",
+        "caption": "LotusScape ahangama - Vue 8"
+      },
+      {
+        "src": "/images/hotel/photo-09.jpg",
+        "alt": "LotusScape ahangama - Photo 9",
+        "caption": "LotusScape ahangama - Vue 9"
+      },
+      {
+        "src": "/images/hotel/photo-10.jpg",
+        "alt": "LotusScape ahangama - Photo 10",
+        "caption": "LotusScape ahangama - Vue 10"
+      }
+    ]
+  },
+  "bookingUrl": "https://www.booking.com/searchresults.html?ss=LotusScape+ahangama+Ahangama+Sri+Lanka",
+  "photos": [
+    "photo-01.jpg",
+    "photo-02.jpg",
+    "photo-03.jpg",
+    "photo-04.jpg",
+    "photo-05.jpg",
+    "photo-06.jpg",
+    "photo-07.jpg",
+    "photo-08.jpg",
+    "photo-09.jpg",
+    "photo-10.jpg"
+  ],
+  "generatedAt": "2026-01-07T00:51:41.194Z"
+}
